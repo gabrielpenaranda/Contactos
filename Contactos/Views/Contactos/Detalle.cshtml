@@ -1,0 +1,28 @@
+﻿@model Contactos.Models.Contacto
+
+@{
+    ViewData["Title"] = "Nuevo Contacto";
+}
+
+<h1 class="text-center">Detalle de Contacto</h1>
+
+<hr>
+
+<dl class="row">
+    <dt class="col-sm-3">Nombre</dt>
+    <dt class="col-sm-9">@Model.Nombre</dt>
+
+    <dt class="col-sm-3">Correo</dt>
+    <dt class="col-sm-9">@Model.Correo</dt>
+
+    <dt class="col-sm-3">Teléfono</dt>
+    <dt class="col-sm-9">@Model.Telefono</dt>
+
+    <dt class="col-sm-3">Dirección</dt>
+    <dt class="col-sm-9">@Model.Direccion</dt>
+
+    <div class="mt-3">
+        <a asp-action="Editar" asp-route-id="@Model.Id" class="btn btn-warning">Editar</a>
+        <a asp-action="Index" class="btn btn-secondary">Volver</a>
+    </div>
+</dl>
